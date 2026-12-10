@@ -3,6 +3,14 @@
 Every notable change to Lullaby is recorded here. The format follows Keep a Changelog and the project uses
 semantic versioning.
 
+## 1.2.0 - 2026-12-10
+
+Built for Hytale 0.8.0 and needs it. No setting changed, so updating is a jar swap.
+
+### Changed
+
+- Waking sleepers takes them off a bed or seat through the new mount controller types of 0.8.0.
+
 ## 1.1.0 - 2026-10-16
 
 Nothing changes for players and no setting changed, so updating is a jar swap.

@@ -5,7 +5,6 @@ import com.hypixel.hytale.builtin.beds.sleep.components.PlayerSomnolence;
 import com.hypixel.hytale.builtin.mounts.MountedComponent;
 import com.hypixel.hytale.component.Ref;
 import com.hypixel.hytale.component.Store;
-import com.hypixel.hytale.protocol.MountController;
 import com.hypixel.hytale.protocol.SoundCategory;
 import com.hypixel.hytale.server.core.asset.type.gameplay.sleep.SleepConfig;
 import com.hypixel.hytale.server.core.universe.PlayerRef;
@@ -45,7 +44,7 @@ public final class Waker {
             Ref<EntityStore> ref = chunk.getReferenceTo(index);
             buffer.putComponent(ref, PlayerSomnolence.getComponentType(), PlayerSomnolence.AWAKE);
             MountedComponent mount = chunk.getComponent(index, MountedComponent.getComponentType());
-            if (mount != null && mount.getControllerType() == MountController.BlockMount) {
+            if (mount != null && mount.isBlockMount()) {
                 buffer.tryRemoveComponent(ref, MountedComponent.getComponentType());
             }
             PlayerRef player = chunk.getComponent(index, PlayerRef.getComponentType());
